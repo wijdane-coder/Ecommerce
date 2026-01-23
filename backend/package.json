@@ -1,15 +1,23 @@
 {
-  "name": "backend",
+  "name": "ecommerce-backend",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "Backend API E-commerce with Node.js, Express and MongoDB",
+  "type": "module",
+  "main": "server.js",
   "scripts": {
+    "start": "node server.js",
     "dev": "nodemon server.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
+  "keywords": [
+    "node",
+    "express",
+    "mongodb",
+    "ecommerce",
+    "api",
+    "jwt"
+  ],
+  "author": "Wijdane Chaanoun",
+  "license": "MIT",
   "dependencies": {
     "bcryptjs": "^3.0.3",
     "cors": "^2.8.5",

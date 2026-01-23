@@ -1,15 +1,17 @@
 import { createRouter, createWebHistory } from "vue-router";
-import Home from "../views/Home.vue";
-import Login from "../views/Login.vue";
-import Register from "../views/Register.vue";
+import Home from "../pages/Home.vue";
+import Products from "../pages/Products.vue";
+import Categories from "../pages/Categories.vue";
 
 const routes = [
   { path: "/", component: Home },
-  { path: "/login", component: Login },
-  { path: "/register", component: Register },
+  { path: "/products", component: Products },
+  { path: "/categories", component: Categories },
 ];
 
-export default createRouter({
+const router = createRouter({
   history: createWebHistory(),
   routes,
 });
+
+export default router;

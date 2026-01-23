@@ -1,9 +1,11 @@
 <template>
-  <nav>
-    <router-link to="/">Home</router-link> |
-    <router-link to="/login">Login</router-link> |
-    <router-link to="/register">Register</router-link>
-  </nav>
-
-  <router-view />
+  <div>
+    <Navbar />
+    <router-view />
+  </div>
 </template>
+
+<script>
+import Navbar from "./components/Navbar.vue";
+export default { components: { Navbar } };
+</script>

@@ -1,8 +1,15 @@
-const express = require("express");
+import express from "express";
+
 const router = express.Router();
-const { register, login } = require("../controllers/authController");
 
-router.post("/register", register);
-router.post("/login", login);
+// exemple de route
+router.post("/login", (req, res) => {
+  res.json({ message: "Login OK" });
+});
 
-module.exports = router;
+router.post("/register", (req, res) => {
+  res.json({ message: "Register OK" });
+});
+
+// ✅ EXPORT PAR DÉFAUT (OBLIGATOIRE)
+export default router;

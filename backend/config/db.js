@@ -1,14 +1,13 @@
-const mongoose = require("mongoose");
+import mongoose from "mongoose";
 
 const connectDB = async () => {
   try {
-    await mongoose.connect(process.env.MONGO_URI);
-    console.log("✅ MongoDB connecté avec succès");
+    const conn = await mongoose.connect(process.env.MONGO_URI); // plus d'options ici
+    console.log(`MongoDB connecté : ${conn.connection.host}`);
   } catch (error) {
-    console.error("❌ Erreur MongoDB :", error.message);
-    // ❌ COMMENTE cette ligne pour tester
-    // process.exit(1);
+    console.error(`Erreur MongoDB : ${error.message}`);
+    process.exit(1);
   }
 };
 
-module.exports = connectDB;
+export default connectDB;
